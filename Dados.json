@@ -1,0 +1,1615 @@
+{
+  "flashcards_eca": [
+    {
+      "id": "ECA-001",
+      "categoria": "DISPOSIÇÕES PRELIMINARES",
+      "pergunta": "Qual é a idade máxima para ser considerado criança, segundo o ECA?",
+      "resposta": "12 anos incompletos.",
+      "artigo": "Art. 2º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-002",
+      "categoria": "DISPOSIÇÕES PRELIMINARES",
+      "pergunta": "Até que idade uma pessoa é considerada adolescente?",
+      "resposta": "Até 18 anos de idade.",
+      "artigo": "Art. 2º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-003",
+      "categoria": "DISPOSIÇÕES PRELIMINARES",
+      "pergunta": "É possível aplicar o ECA excepcionalmente a pessoas com mais de 18 anos? Até que idade?",
+      "resposta": "Sim, aplica-se excepcionalmente às pessoas entre 18 e 21 anos nos casos expressos em lei.",
+      "artigo": "Art. 2º, Parágrafo único",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-004",
+      "categoria": "DISPOSIÇÕES PRELIMINARES",
+      "pergunta": "Quais são os deveres da família, comunidade, sociedade e poder público em relação aos direitos da criança e do adolescente?",
+      "resposta": "É dever assegurar, com absoluta prioridade, a efetivação dos direitos à vida, saúde, alimentação, educação, esporte, lazer, profissionalização, cultura, dignidade, respeito, liberdade e convivência familiar e comunitária.",
+      "artigo": "Art. 4º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-005",
+      "categoria": "DISPOSIÇÕES PRELIMINARES",
+      "pergunta": "O que compreende a 'garantia de prioridade' mencionada no ECA?",
+      "resposta": "a) Primazia de receber proteção e socorro; b) Precedência de atendimento nos serviços públicos; c) Preferência na formulação e execução de políticas sociais públicas; d) Destinação privilegiada de recursos públicos.",
+      "artigo": "Art. 4º, §1º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-006",
+      "categoria": "DISPOSIÇÕES PRELIMINARES",
+      "pergunta": "O que constitui 'assistência afetiva' conforme a nova redação do ECA?",
+      "resposta": "I - Orientação quanto às principais escolhas profissionais, educacionais e culturais; II - Solidariedade e apoio em momentos de sofrimento; III - Presença física espontaneamente solicitada pela criança/adolescente.",
+      "artigo": "Art. 4º, §3º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-007",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "Qual é o direito assegurado à gestante através do SUS?",
+      "resposta": "O acesso a programas de saúde da mulher, planejamento reprodutivo, nutrição adequada, atenção humanizada à gravidez, parto e puerpério, e atendimento pré-natal, perinatal e pós-natal integral.",
+      "artigo": "Art. 8º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-008",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "O parto por cesariana deve ser aplicado em quais circunstâncias?",
+      "resposta": "Apenas por motivos médicos, garantindo-se à gestante o direito a um parto natural cuidadoso.",
+      "artigo": "Art. 8º, §8º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-009",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "Quando é realizada a Semana Nacional de Prevenção da Gravidez na Adolescência?",
+      "resposta": "Anualmente na semana que inclui o dia 1º de fevereiro.",
+      "artigo": "Art. 8º-A",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-010",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "Quais são as obrigações dos hospitais em relação ao recém-nascido?",
+      "resposta": "I - Manter registro por 18 anos; II - Identificar o neonato (impressão plantar/digital) e a mãe; III - Proceder a exames diagnósticos; IV - Fornecer declaração de nascimento; V - Manter alojamento conjunto; VI - Acompanhar a amamentação.",
+      "artigo": "Art. 10",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-011",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "A partir de qual lei o Teste do Pezinho foi ampliado? Quais doenças da Etapa 1 devem ser rastreadas?",
+      "resposta": "Lei nº 14.154/2021. Etapa 1: Fenilcetonúria, Hipotireoidismo Congênito, Doença Falciforme, Fibrose Cística, Hiperplasia Adrenal Congênita, Deficiência de Biotinidase, Toxoplasmose Congênita.",
+      "artigo": "Art. 10, §1º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-012",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "Quem tem direito ao atendimento integral à saúde da criança e do adolescente?",
+      "resposta": "É assegurado acesso integral às linhas de cuidado por intermédio do SUS, observado o princípio da equidade.",
+      "artigo": "Art. 11",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-013",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "Em casos de internação, quais são os direitos da família?",
+      "resposta": "Os estabelecimentos devem proporcionar condições para a permanência em tempo integral de um dos pais ou responsável.",
+      "artigo": "Art. 12",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-014",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "Qual a obrigação dos profissionais de saúde ao suspeitar de maus-tratos?",
+      "resposta": "Comunicar obrigatoriamente ao Conselho Tutelar da localidade.",
+      "artigo": "Art. 13",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-015",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "É obrigatória a vacinação de crianças?",
+      "resposta": "Sim, nos casos recomendados pelas autoridades sanitárias.",
+      "artigo": "Art. 14, §1º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-016",
+      "categoria": "DIREITO À LIBERDADE, RESPEITO E DIGNIDADE",
+      "pergunta": "O direito à liberdade da criança e do adolescente compreende quais aspectos?",
+      "resposta": "Ir, vir e estar; opinião e expressão; crença e culto religioso; brincar e praticar esportes; participar da vida familiar e comunitária; participar da vida política; buscar refúgio, auxílio e orientação.",
+      "artigo": "Art. 16",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-017",
+      "categoria": "DIREITO À LIBERDADE, RESPEITO E DIGNIDADE",
+      "pergunta": "Em que consiste o direito ao respeito?",
+      "resposta": "Na inviolabilidade da integridade física, psíquica e moral, abrangendo a preservação da imagem, identidade, autonomia, valores, ideias, crenças, espaços e objetos pessoais.",
+      "artigo": "Art. 17",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-018",
+      "categoria": "DIREITO À LIBERDADE, RESPEITO E DIGNIDADE",
+      "pergunta": "É permitido o uso de castigo físico como forma de educação?",
+      "resposta": "Não. A criança e o adolescente têm o direito de ser educados e cuidados sem o uso de castigo físico ou tratamento cruel ou degradante.",
+      "artigo": "Art. 18-A",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-019",
+      "categoria": "DIREITO À LIBERDADE, RESPEITO E DIGNIDADE",
+      "pergunta": "Quais medidas podem ser aplicadas a quem usar castigo físico?",
+      "resposta": "Encaminhamento a programa de proteção à família; tratamento psicológico; cursos de orientação; obrigação de encaminhar a criança a tratamento; advertência; garantia de tratamento à vítima.",
+      "artigo": "Art. 18-B",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-020",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Qual é o tempo máximo de permanência de uma criança em acolhimento institucional?",
+      "resposta": "18 meses, salvo comprovada necessidade fundamentada.",
+      "artigo": "Art. 19, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-021",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O que deve acontecer se uma gestante manifestar interesse em entregar seu filho para adoção?",
+      "resposta": "Deve ser encaminhada à Justiça da Infância e da Juventude.",
+      "artigo": "Art. 19-A",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-022",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O que é o 'apadrinhamento' previsto no ECA?",
+      "resposta": "Estabelecer e proporcionar vínculos externos à instituição para fins de convivência familiar e comunitária e colaboração com o desenvolvimento da criança/adolescente acolhido.",
+      "artigo": "Art. 19-B, §1º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-023",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A condenação criminal dos pais implica automaticamente na perda do poder familiar?",
+      "resposta": "Não. Só implica se for condenação por crime doloso, sujeito à pena de reclusão, contra o próprio filho, outro titular do poder familiar ou descendente.",
+      "artigo": "Art. 23, §2º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-024",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O que se entende por 'família natural' e 'família extensa'?",
+      "resposta": "Família natural: comunidade formada pelos pais ou qualquer deles e seus descendentes. Família extensa/ampliada: parentes próximos com os quais a criança convive e mantém vínculos de afinidade e afetividade.",
+      "artigo": "Art. 25",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-025",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O reconhecimento de filiação fora do casamento é um direito imprescritível?",
+      "resposta": "Sim, é um direito personalíssimo, indisponível e imprescritível.",
+      "artigo": "Art. 27",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-026",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Quais são as modalidades de colocação em família substituta?",
+      "resposta": "Guarda, tutela ou adoção.",
+      "artigo": "Art. 28",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-027",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Irmãos devem ser colocados juntos em família substituta?",
+      "resposta": "Sim, salvo comprovada existência de risco de abuso ou outra situação que justifique excepcionalmente a separação.",
+      "artigo": "Art. 28, §4º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-028",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Em caso de criança indígena, o que é obrigatório considerar na colocação familiar?",
+      "resposta": "Considerar e respeitar sua identidade social e cultural, costumes, tradições e instituições. A colocação deve ocorrer prioritariamente no seio de sua comunidade ou com membros da mesma etnia.",
+      "artigo": "Art. 28, §6º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-029",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A guarda confere ao detentor o direito de se opor a terceiros, inclusive aos pais?",
+      "resposta": "Sim.",
+      "artigo": "Art. 33",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-030",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A guarda pode ser revogada?",
+      "resposta": "Sim, a qualquer tempo, mediante ato judicial fundamentado, ouvido o Ministério Público.",
+      "artigo": "Art. 35",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-031",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A adoção é medida excepcional ou regra?",
+      "resposta": "É medida excepcional e irrevogável, à qual se recorre apenas quando esgotados os recursos de manutenção na família natural ou extensa.",
+      "artigo": "Art. 39, §1º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-032",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "É permitida a adoção por procuração?",
+      "resposta": "Não, é vedada.",
+      "artigo": "Art. 39, §2º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-033",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Qual a idade máxima para ser adotado?",
+      "resposta": "O adotando deve contar com, no máximo, 18 anos à data do pedido, salvo se já estiver sob a guarda ou tutela dos adotantes.",
+      "artigo": "Art. 40",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-034",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A adoção desliga o adotado de qualquer vínculo com os pais biológicos?",
+      "resposta": "Sim, salvo os impedimentos matrimoniais.",
+      "artigo": "Art. 41",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-035",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Qual a idade mínima para adotar?",
+      "resposta": "18 anos, independentemente do estado civil.",
+      "artigo": "Art. 42",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-036",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Qual a diferença mínima de idade entre adotante e adotando?",
+      "resposta": "O adotante deve ser, pelo menos, 16 anos mais velho.",
+      "artigo": "Art. 42, §3º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-037",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O consentimento dos pais biológicos é sempre necessário para a adoção?",
+      "resposta": "Não. É dispensado se os pais forem desconhecidos ou tenham sido destituídos do poder familiar.",
+      "artigo": "Art. 45, §1º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-038",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Qual o prazo máximo para o estágio de convivência na adoção nacional?",
+      "resposta": "90 dias, prorrogável por igual período.",
+      "artigo": "Art. 46",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-039",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Qual o prazo para o estágio de convivência na adoção internacional?",
+      "resposta": "No mínimo 30 e no máximo 45 dias, prorrogável por igual período, uma única vez.",
+      "artigo": "Art. 46, §3º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-040",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A adoção produz efeitos a partir de quando?",
+      "resposta": "Do trânsito em julgado da sentença, exceto se o adotante falecer durante o processo, quando retroage à data do óbito.",
+      "artigo": "Art. 47, §7º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-041",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O adotado tem direito a conhecer sua origem biológica?",
+      "resposta": "Sim, após completar 18 anos. Antes disso, pode ser deferido a pedido, com assistência jurídica e psicológica.",
+      "artigo": "Art. 48",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-042",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Quem tem prioridade nos cadastros de adoção?",
+      "resposta": "Pessoas interessadas em adotar criança ou adolescente com deficiência, doença crônica, necessidades específicas de saúde ou grupo de irmãos.",
+      "artigo": "Art. 50, §15",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-043",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Quando a adoção internacional de brasileiro é permitida?",
+      "resposta": "Quando restar comprovado: a) que a colocação em família adotiva é solução adequada; b) que foram esgotadas todas as possibilidades com famílias brasileiras; c) que o adolescente foi consultado e está preparado.",
+      "artigo": "Art. 51, §1º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-044",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Quem tem preferência em caso de adoção internacional de brasileiro?",
+      "resposta": "Brasileiros residentes no exterior.",
+      "artigo": "Art. 51, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-045",
+      "categoria": "DIREITO À EDUCAÇÃO, CULTURA, ESPORTE E LAZER",
+      "pergunta": "Qual a responsabilidade das instituições de ensino quanto ao uso de drogas?",
+      "resposta": "É dever assegurar medidas de conscientização, prevenção e enfrentamento ao uso ou dependência de drogas ilícitas.",
+      "artigo": "Art. 53-A",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-046",
+      "categoria": "DIREITO À EDUCAÇÃO, CULTURA, ESPORTE E LAZER",
+      "pergunta": "Qual a idade para atendimento em creche e pré-escola?",
+      "resposta": "Crianças de zero a cinco anos de idade.",
+      "artigo": "Art. 54, IV",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-047",
+      "categoria": "DIREITO À EDUCAÇÃO, CULTURA, ESPORTE E LAZER",
+      "pergunta": "O não oferecimento do ensino obrigatório pelo poder público importa em responsabilidade?",
+      "resposta": "Sim, importa responsabilidade da autoridade competente.",
+      "artigo": "Art. 54, §2º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-048",
+      "categoria": "DIREITO À EDUCAÇÃO, CULTURA, ESPORTE E LAZER",
+      "pergunta": "As instituições que recebem recursos públicos devem manter certidões de antecedentes criminais de colaboradores?",
+      "resposta": "Sim, atualizadas a cada 6 meses. Estabelecimentos educacionais devem fazer o mesmo, independentemente de receber recursos.",
+      "artigo": "Art. 59-A",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-049",
+      "categoria": "DIREITO À PROFISSIONALIZAÇÃO E PROTEÇÃO NO TRABALHO",
+      "pergunta": "É permitido trabalho a menores de 14 anos?",
+      "resposta": "Não, é proibido qualquer trabalho, salvo na condição de aprendiz.",
+      "artigo": "Art. 60",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-050",
+      "categoria": "DIREITO À PROFISSIONALIZAÇÃO E PROTEÇÃO NO TRABALHO",
+      "pergunta": "Qual é o horário considerado noturno, vedado ao adolescente trabalhador?",
+      "resposta": "Entre as 22 horas de um dia e as 5 horas do dia seguinte.",
+      "artigo": "Art. 67, I",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-051",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "Quais são as principais ações para coibir castigos físicos?",
+      "resposta": "Campanhas educativas, integração entre órgãos, capacitação de profissionais, apoio a resolução pacífica de conflitos, ações junto aos pais, espaços intersetoriais, estudos e pesquisas, etc.",
+      "artigo": "Art. 70-A",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-052",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "As entidades de saúde e educação devem ter pessoas capacitadas para reconhecer o quê?",
+      "resposta": "Para reconhecer e comunicar ao Conselho Tutelar suspeitas ou casos de crimes praticados contra a criança e o adolescente.",
+      "artigo": "Art. 70-B",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-053",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "Crianças menores de 10 anos podem ingressar em locais de diversão sozinhas?",
+      "resposta": "Não, somente quando acompanhadas dos pais ou responsável.",
+      "artigo": "Art. 75, Parágrafo único",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-054",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "É proibida a venda de que produtos a crianças e adolescentes?",
+      "resposta": "Armas, munições, explosivos; bebidas alcoólicas; produtos que causem dependência; fogos de estampido/artifício (exceto os de baixo risco); revistas pornográficas; bilhetes lotéricos.",
+      "artigo": "Art. 81",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-055",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "Crianças menores de 16 anos podem viajar desacompanhadas para fora da comarca?",
+      "resposta": "Não, sem expressa autorização judicial.",
+      "artigo": "Art. 83",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-056",
+      "categoria": "POLÍTICA DE ATENDIMENTO",
+      "pergunta": "Quais são as linhas de ação da política de atendimento?",
+      "resposta": "Políticas sociais básicas; assistência social; serviços especiais de prevenção; serviço de identificação e localização; proteção jurídico-social; políticas para abreviar afastamento familiar; campanhas de estímulo ao acolhimento e adoção.",
+      "artigo": "Art. 87",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-057",
+      "categoria": "POLÍTICA DE ATENDIMENTO",
+      "pergunta": "Quais são as diretrizes da política de atendimento?",
+      "resposta": "Municipalização; criação de conselhos; criação de programas; manutenção de fundos; integração operacional de órgãos; mobilização da opinião pública; especialização de profissionais; formação profissional; pesquisa.",
+      "artigo": "Art. 88",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-058",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "Quais são os regimes de atendimento das entidades?",
+      "resposta": "Orientação e apoio sócio-familiar; apoio sócio-educativo; colocação familiar; acolhimento institucional; prestação de serviços à comunidade; liberdade assistida; semiliberdade; internação.",
+      "artigo": "Art. 90",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-059",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "O registro de entidade não-governamental tem validade máxima de quanto tempo?",
+      "resposta": "4 anos.",
+      "artigo": "Art. 91, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-060",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "Quais princípios devem adotar as entidades de acolhimento?",
+      "resposta": "Preservação dos vínculos; promoção da reintegração; integração em família substituta; atendimento personalizado; não desmembramento de irmãos; evitar transferências; participação na comunidade; preparação para desligamento.",
+      "artigo": "Art. 92",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-061",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "Em quanto tempo uma entidade deve comunicar o acolhimento de urgência?",
+      "resposta": "Em até 24 horas ao Juiz da Infância e da Juventude.",
+      "artigo": "Art. 93",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-062",
+      "categoria": "MEDIDAS DE PROTEÇÃO",
+      "pergunta": "As medidas de proteção podem ser aplicadas cumulativamente?",
+      "resposta": "Sim, podem ser aplicadas isolada ou cumulativamente, e substituídas a qualquer tempo.",
+      "artigo": "Art. 99",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-063",
+      "categoria": "MEDIDAS DE PROTEÇÃO",
+      "pergunta": "Qual princípio rege a aplicação das medidas, significando que a intervenção deve ser a necessária e adequada à situação?",
+      "resposta": "Proporcionalidade e atualidade.",
+      "artigo": "Art. 100, Parágrafo único, VIII",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-064",
+      "categoria": "MEDIDAS DE PROTEÇÃO",
+      "pergunta": "O acolhimento institucional é medida provisória ou definitiva?",
+      "resposta": "Provisória e excepcional, utilizável como forma de transição para reintegração familiar ou colocação em família substituta.",
+      "artigo": "Art. 101, §1º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-065",
+      "categoria": "MEDIDAS DE PROTEÇÃO",
+      "pergunta": "Em que documento a criança é encaminhada ao acolhimento institucional?",
+      "resposta": "Na Guia de Acolhimento, expedida pela autoridade judiciária.",
+      "artigo": "Art. 101, §3º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-066",
+      "categoria": "MEDIDAS DE PROTEÇÃO",
+      "pergunta": "Qual o prazo para o Ministério Público ajuizar ação de destituição do poder familiar após relatório da entidade?",
+      "resposta": "15 dias, salvo se entender necessária a realização de estudos complementares.",
+      "artigo": "Art. 101, §10",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-067",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "O que se considera 'ato infracional'?",
+      "resposta": "A conduta descrita como crime ou contravenção penal.",
+      "artigo": "Art. 103",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-068",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "Adolescentes são penalmente imputáveis?",
+      "resposta": "Não, são penalmente inimputáveis, sujeitos às medidas socioeducativas.",
+      "artigo": "Art. 104",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-069",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "Qual o prazo máximo para a internação provisória (antes da sentença)?",
+      "resposta": "45 dias.",
+      "artigo": "Art. 108",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-070",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "O adolescente civilmente identificado pode ser submetido a identificação compulsória pela polícia?",
+      "resposta": "Não, salvo para efeito de confrontação, havendo dúvida fundada.",
+      "artigo": "Art. 109",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-071",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "Qual garantia assegura ao adolescente o direito de ser ouvido pessoalmente pela autoridade competente?",
+      "resposta": "Garantia processual prevista no Art. 111, V.",
+      "artigo": "Art. 111",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-072",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "A prestação de serviços à comunidade pode exceder quantas horas semanais?",
+      "resposta": "Oito horas semanais.",
+      "artigo": "Art. 117, Parágrafo único",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-073",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "Qual o prazo mínimo da liberdade assistida?",
+      "resposta": "Seis meses.",
+      "artigo": "Art. 118, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-074",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "A internação deve ser reavaliada no máximo a cada quanto tempo?",
+      "resposta": "Seis meses.",
+      "artigo": "Art. 121, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-075",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "Qual o período máximo de internação?",
+      "resposta": "Três anos.",
+      "artigo": "Art. 121, §3º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-076",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "A liberação do adolescente internado é compulsória a que idade?",
+      "resposta": "Aos 21 anos de idade.",
+      "artigo": "Art. 121, §5º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-077",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "Adolescente internado tem direito a receber visitas com que frequência mínima?",
+      "resposta": "Ao menos semanalmente.",
+      "artigo": "Art. 124, VII",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-078",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "A remissão pode incluir a aplicação de medida de internação?",
+      "resposta": "Não, exceto a colocação em regime de semi-liberdade e a internação.",
+      "artigo": "Art. 127",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-079",
+      "categoria": "MEDIDAS AOS PAIS OU RESPONSÁVEL",
+      "pergunta": "Qual medida pode ser aplicada aos pais que não matriculam o filho?",
+      "resposta": "Obrigação de matricular o filho e acompanhar sua frequência e aproveitamento escolar.",
+      "artigo": "Art. 129, V",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-080",
+      "categoria": "MEDIDAS AOS PAIS OU RESPONSÁVEL",
+      "pergunta": "Em caso de maus-tratos, o que a autoridade judiciária pode determinar como medida cautelar?",
+      "resposta": "O afastamento do agressor da moradia comum e a fixação provisória de alimentos.",
+      "artigo": "Art. 130",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-081",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "O Conselho Tutelar é órgão jurisdicional?",
+      "resposta": "Não, é órgão permanente, autônomo e não jurisdicional.",
+      "artigo": "Art. 131",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-082",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "Quantos membros compõem o Conselho Tutelar?",
+      "resposta": "Cinco membros.",
+      "artigo": "Art. 132",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-083",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "Qual o mandato dos conselheiros tutelares?",
+      "resposta": "4 anos, permitida a recondução por novos processos de escolha.",
+      "artigo": "Art. 132",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-084",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "Qual a idade mínima para ser conselheiro tutelar?",
+      "resposta": "Superior a 21 anos.",
+      "artigo": "Art. 133, II",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-085",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "Os conselheiros tutelares têm direito a férias remuneradas?",
+      "resposta": "Sim, acrescidas de 1/3 do valor da remuneração mensal.",
+      "artigo": "Art. 134, II",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-086",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "O exercício da função de conselheiro constitui serviço público relevante?",
+      "resposta": "Sim.",
+      "artigo": "Art. 135",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-087",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "O Conselho Tutelar pode requisitar serviços públicos?",
+      "resposta": "Sim, nas áreas de saúde, educação, assistência social, previdência, trabalho e segurança.",
+      "artigo": "Art. 136, III, a",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-088",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "As decisões do Conselho Tutelar podem ser revistas?",
+      "resposta": "Sim, pela autoridade judiciária, a pedido de quem tenha legítimo interesse.",
+      "artigo": "Art. 137",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-089",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "Quando ocorre a posse dos novos conselheiros tutelares?",
+      "resposta": "No dia 10 de janeiro do ano subsequente ao processo de escolha.",
+      "artigo": "Art. 139, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-090",
+      "categoria": "ACESSO À JUSTIÇA",
+      "pergunta": "As ações da Justiça da Infância são isentas de custas?",
+      "resposta": "Sim, ressalvada a hipótese de litigância de má-fé.",
+      "artigo": "Art. 141, §2º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-091",
+      "categoria": "ACESSO À JUSTIÇA",
+      "pergunta": "É permitida a divulgação de atos judiciais que digam respeito a adolescente autor de ato infracional?",
+      "resposta": "Não, é vedada. Qualquer notícia não pode identificar a criança ou adolescente.",
+      "artigo": "Art. 143",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-092",
+      "categoria": "JUSTIÇA DA INFÂNCIA E JUVENTUDE",
+      "pergunta": "Como se determina a competência do juiz em casos envolvendo crianças?",
+      "resposta": "Pelo domicílio dos pais ou responsável, ou pelo lugar onde se encontre a criança, à falta dos pais.",
+      "artigo": "Art. 147",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-093",
+      "categoria": "JUSTIÇA DA INFÂNCIA E JUVENTUDE",
+      "pergunta": "A Justiça da Infância é competente para ações de alimentos?",
+      "resposta": "Sim.",
+      "artigo": "Art. 148, Parágrafo único, g",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-094",
+      "categoria": "PROCEDIMENTOS",
+      "pergunta": "Os prazos do ECA são contados em dias úteis ou corridos?",
+      "resposta": "Em dias corridos, excluído o dia do começo e incluído o dia do vencimento.",
+      "artigo": "Art. 152, §2º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-095",
+      "categoria": "PROCEDIMENTOS - PERDA DO PODER FAMILIAR",
+      "pergunta": "Como se inicia o procedimento de perda do poder familiar?",
+      "resposta": "Por provocação do Ministério Público ou de quem tenha legítimo interesse.",
+      "artigo": "Art. 155",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-096",
+      "categoria": "PROCEDIMENTOS - PERDA DO PODER FAMILIAR",
+      "pergunta": "Qual o prazo para o requerido oferecer resposta na ação de perda do poder familiar?",
+      "resposta": "10 dias.",
+      "artigo": "Art. 158",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-097",
+      "categoria": "PROCEDIMENTOS - PERDA DO PODER FAMILIAR",
+      "pergunta": "É obrigatória a oitiva dos pais na ação de perda do poder familiar?",
+      "resposta": "Sim, sempre que identificados e em local conhecido, salvo se não comparecerem devidamente citados.",
+      "artigo": "Art. 161, §4º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-098",
+      "categoria": "PROCEDIMENTOS - PERDA DO PODER FAMILIAR",
+      "pergunta": "Qual o prazo máximo para conclusão do procedimento de destituição do poder familiar?",
+      "resposta": "120 dias.",
+      "artigo": "Art. 163",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-099",
+      "categoria": "PROCEDIMENTOS - ADOÇÃO",
+      "pergunta": "O consentimento dos pais para a adoção é retratável até quando?",
+      "resposta": "Até a data da audiência de manifestação, e podem exercer o arrependimento no prazo de 10 dias da sentença de extinção do poder familiar.",
+      "artigo": "Art. 166, §5º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-100",
+      "categoria": "PROCEDIMENTOS - ADOÇÃO",
+      "pergunta": "Qual o prazo máximo para conclusão da ação de adoção?",
+      "resposta": "120 dias, prorrogável uma única vez por igual período.",
+      "artigo": "Art. 47, §10",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-101",
+      "categoria": "PROCEDIMENTOS - ATO INFRACIONAL",
+      "pergunta": "Para onde é encaminhado o adolescente apreendido em flagrante?",
+      "resposta": "À autoridade policial competente.",
+      "artigo": "Art. 172",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-102",
+      "categoria": "PROCEDIMENTOS - ATO INFRACIONAL",
+      "pergunta": "O adolescente apreendido deve ser liberado se apresentado algum dos pais?",
+      "resposta": "Sim, prontamente, sob termo de compromisso de apresentação ao MP, exceto se houver risco à sua segurança ou à ordem pública.",
+      "artigo": "Art. 174",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-103",
+      "categoria": "PROCEDIMENTOS - ATO INFRACIONAL",
+      "pergunta": "O adolescente pode ser transportado em compartimento fechado de viatura policial?",
+      "resposta": "Não, em condições atentatórias à sua dignidade ou que impliquem risco à sua integridade.",
+      "artigo": "Art. 178",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-104",
+      "categoria": "PROCEDIMENTOS - ATO INFRACIONAL",
+      "pergunta": "O que o MP pode fazer ao receber o adolescente apreendido?",
+      "resposta": "Promover o arquivamento, conceder a remissão ou representar à autoridade judiciária para aplicação de medida socioeducativa.",
+      "artigo": "Art. 180",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-105",
+      "categoria": "PROCEDIMENTOS - ATO INFRACIONAL",
+      "pergunta": "Qual o prazo máximo para conclusão do procedimento com adolescente internado provisoriamente?",
+      "resposta": "45 dias, improrrogável.",
+      "artigo": "Art. 183",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-106",
+      "categoria": "PROCEDIMENTOS - INFILTRAÇÃO",
+      "pergunta": "Para investigar quais crimes é permitida a infiltração de agentes na internet?",
+      "resposta": "Crimes contra a dignidade sexual previstos no ECA (arts. 240, 241, 241-A a D) e no Código Penal (arts. 154-A, 217-A, 218, 218-A e 218-B).",
+      "artigo": "Art. 190-A",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-107",
+      "categoria": "PROCEDIMENTOS - INFILTRAÇÃO",
+      "pergunta": "Qual o prazo máximo para uma operação de infiltração na internet?",
+      "resposta": "90 dias, renovável, com total não excedente a 720 dias.",
+      "artigo": "Art. 190-A, III",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-108",
+      "categoria": "RECURSOS",
+      "pergunta": "Os recursos nos procedimentos do ECA são interpostos independentemente de preparo?",
+      "resposta": "Sim.",
+      "artigo": "Art. 198, I",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-109",
+      "categoria": "RECURSOS",
+      "pergunta": "Qual o prazo para interpor e responder recursos no ECA (exceto embargos de declaração)?",
+      "resposta": "10 dias.",
+      "artigo": "Art. 198, II",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-110",
+      "categoria": "RECURSOS",
+      "pergunta": "A sentença que deferiu a adoção está sujeita a que efeito da apelação?",
+      "resposta": "Apenas efeito devolutivo, salvo se adoção internacional ou houver perigo de dano irreparável.",
+      "artigo": "Art. 199-A",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-111",
+      "categoria": "MINISTÉRIO PÚBLICO",
+      "pergunta": "O MP pode conceder a remissão como forma de exclusão do processo?",
+      "resposta": "Sim.",
+      "artigo": "Art. 201, I",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-112",
+      "categoria": "MINISTÉRIO PÚBLICO",
+      "pergunta": "O MP pode instaurar inquérito civil para proteção dos interesses da infância?",
+      "resposta": "Sim.",
+      "artigo": "Art. 201, V",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-113",
+      "categoria": "MINISTÉRIO PÚBLICO",
+      "pergunta": "A falta de intervenção do MP nos processos acarreta em quê?",
+      "resposta": "Nulidade do feito.",
+      "artigo": "Art. 204",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-114",
+      "categoria": "PROTEÇÃO JUDICIAL DE INTERESSES COLETIVOS",
+      "pergunta": "Quem são os legitimados para propor ações coletivas em defesa de direitos da criança?",
+      "resposta": "O MP; a União, Estados, Municípios, DF e Territórios; associações legalmente constituídas há pelo menos 1 ano com fim institucional de defesa desses direitos.",
+      "artigo": "Art. 210",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-115",
+      "categoria": "PROTEÇÃO JUDICIAL DE INTERESSES COLETIVOS",
+      "pergunta": "Para onde revertem os valores das multas aplicadas?",
+      "resposta": "Ao fundo gerido pelo Conselho dos Direitos da Criança e do Adolescente do respectivo município.",
+      "artigo": "Art. 214",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-116",
+      "categoria": "CRIMES",
+      "pergunta": "Os crimes do ECA são de ação pública incondicionada ou condicionada?",
+      "resposta": "Ação pública incondicionada.",
+      "artigo": "Art. 227",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-117",
+      "categoria": "CRIMES",
+      "pergunta": "Aplica-se a Lei nº 9.099/95 (Juizados Especiais) aos crimes cometidos contra crianças?",
+      "resposta": "Não, independentemente da pena prevista.",
+      "artigo": "Art. 226, §1º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-118",
+      "categoria": "CRIMES",
+      "pergunta": "Qual a pena por deixar de identificar corretamente o neonato e a parturiente?",
+      "resposta": "Detenção de 6 meses a 2 anos (culposo: 2 a 6 meses ou multa).",
+      "artigo": "Art. 229",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-119",
+      "categoria": "CRIMES",
+      "pergunta": "Qual a pena por privar adolescente de liberdade sem flagrante ou ordem judicial?",
+      "resposta": "Detenção de 6 meses a 2 anos.",
+      "artigo": "Art. 230",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-120",
+      "categoria": "CRIMES",
+      "pergunta": "Subtrair criança para colocação em lar substituto é crime? Qual a pena?",
+      "resposta": "Sim. Reclusão de 2 a 6 anos e multa.",
+      "artigo": "Art. 237",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-121",
+      "categoria": "CRIMES",
+      "pergunta": "Prometer ou efetivar a entrega de filho mediante paga é crime?",
+      "resposta": "Sim. Reclusão de 1 a 4 anos e multa.",
+      "artigo": "Art. 238",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-122",
+      "categoria": "CRIMES",
+      "pergunta": "Produzir cena de sexo explícito com adolescente é crime? Qual a pena?",
+      "resposta": "Sim. Reclusão de 4 a 8 anos e multa.",
+      "artigo": "Art. 240",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-123",
+      "categoria": "CRIMES",
+      "pergunta": "Vender ou expor à venda registro de cena pornográfica com adolescente é crime?",
+      "resposta": "Sim. Reclusão de 4 a 8 anos e multa.",
+      "artigo": "Art. 241",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-124",
+      "categoria": "CRIMES",
+      "pergunta": "Oferecer ou divulgar, por qualquer meio, cena pornográfica com adolescente é crime?",
+      "resposta": "Sim. Reclusão de 3 a 6 anos e multa.",
+      "artigo": "Art. 241-A",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-125",
+      "categoria": "CRIMES",
+      "pergunta": "Adquirir ou armazenar cena pornográfica com adolescente é crime?",
+      "resposta": "Sim. Reclusão de 1 a 4 anos e multa. A pena é diminuída se for pequena quantidade.",
+      "artigo": "Art. 241-B",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-126",
+      "categoria": "CRIMES",
+      "pergunta": "Aliciar criança pela internet para praticar ato libidinoso é crime?",
+      "resposta": "Sim. Reclusão de 1 a 3 anos e multa.",
+      "artigo": "Art. 241-D",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-127",
+      "categoria": "CRIMES",
+      "pergunta": "Vender arma a adolescente é crime? Qual a pena?",
+      "resposta": "Sim. Reclusão de 3 a 6 anos.",
+      "artigo": "Art. 242",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-128",
+      "categoria": "CRIMES",
+      "pergunta": "Servir bebida alcoólica a adolescente é crime?",
+      "resposta": "Sim. Detenção de 2 a 4 anos e multa.",
+      "artigo": "Art. 243",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-129",
+      "categoria": "CRIMES",
+      "pergunta": "Submeter adolescente à prostituição é crime? Qual a pena?",
+      "resposta": "Sim. Reclusão de 4 a 10 anos e multa, além da perda de bens.",
+      "artigo": "Art. 244-A",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-130",
+      "categoria": "CRIMES",
+      "pergunta": "Corromper menor de 18 anos induzindo-o a praticar infração penal é crime?",
+      "resposta": "Sim. Reclusão de 1 a 4 anos.",
+      "artigo": "Art. 244-B",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-131",
+      "categoria": "INFRACÕES ADMINISTRATIVAS",
+      "pergunta": "Qual a pena por deixar de comunicar suspeita de maus-tratos à autoridade?",
+      "resposta": "Multa de 3 a 20 salários de referência, dobrada em caso de reincidência.",
+      "artigo": "Art. 245",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-132",
+      "categoria": "INFRACÕES ADMINISTRATIVAS",
+      "pergunta": "Divulgar nome de adolescente em ato infracional é infração?",
+      "resposta": "Sim. Multa de 3 a 20 salários de referência, dobrada em reincidência.",
+      "artigo": "Art. 247",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-133",
+      "categoria": "INFRACÕES ADMINISTRATIVAS",
+      "pergunta": "Descumprir deveres inerentes ao poder familiar é infração?",
+      "resposta": "Sim. Multa de 3 a 20 salários de referência, dobrada em reincidência.",
+      "artigo": "Art. 249",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-134",
+      "categoria": "INFRACÕES ADMINISTRATIVAS",
+      "pergunta": "Hospedar adolescente desacompanhado sem autorização é infração?",
+      "resposta": "Sim. Multa. Na reincidência, fechamento por até 15 dias. Reincidência em <30 dias: fechamento definitivo.",
+      "artigo": "Art. 250",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-135",
+      "categoria": "INFRACÕES ADMINISTRATIVAS",
+      "pergunta": "Transportar criança em desacordo com as regras de viagem é infração?",
+      "resposta": "Sim. Multa de 3 a 20 salários, dobrada em reincidência.",
+      "artigo": "Art. 251",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-136",
+      "categoria": "INFRACÕES ADMINISTRATIVAS",
+      "pergunta": "Deixar de providenciar a instalação dos cadastros de adoção e acolhimento é infração?",
+      "resposta": "Sim. Multa de R$ 1.000 a R$ 3.000.",
+      "artigo": "Art. 258-A",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-137",
+      "categoria": "DISPOSIÇÕES FINAIS",
+      "pergunta": "Os contribuintes podem deduzir doações aos Fundos da Criança do Imposto de Renda?",
+      "resposta": "Sim. Pessoa Jurídica (lucro real): até 1% do imposto devido. Pessoa Física: até 6% do imposto apurado na Declaração Anual.",
+      "artigo": "Art. 260",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-138",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A guarda de fato autoriza a dispensa do estágio de convivência na adoção?",
+      "resposta": "Não, a simples guarda de fato não autoriza, por si só, a dispensa.",
+      "artigo": "Art. 46, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-139",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Quem pode ser padrinhos ou madrinhas em programa de apadrinhamento?",
+      "resposta": "Pessoas maiores de 18 anos não inscritas nos cadastros de adoção, que cumpram os requisitos do programa.",
+      "artigo": "Art. 19-B, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-140",
+      "categoria": "MEDIDAS DE PROTEÇÃO",
+      "pergunta": "Quem tem acesso ao cadastro de crianças em acolhimento mantido pelo juiz?",
+      "resposta": "Ministério Público, Conselho Tutelar, órgão gestor da Assistência Social e Conselhos Municipais dos Direitos da Criança e da Assistência Social.",
+      "artigo": "Art. 101, §12",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-141",
+      "categoria": "ACESSO À JUSTIÇA",
+      "pergunta": "Menores de 16 anos são representados ou assistidos em juízo?",
+      "resposta": "Representados. Maiores de 16 e menores de 21 são assistidos.",
+      "artigo": "Art. 142",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-142",
+      "categoria": "PROCEDIMENTOS - HABILITAÇÃO À ADOÇÃO",
+      "pergunta": "Quais documentos são necessários para habilitação à adoção?",
+      "resposta": "Qualificação completa; dados familiares; cópias de certidões; cópias de identidade e CPF; comprovante de renda e domicílio; atestados de sanidade; certidão de antecedentes criminais; certidão negativa cível.",
+      "artigo": "Art. 197-A",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-143",
+      "categoria": "PROCEDIMENTOS - HABILITAÇÃO À ADOÇÃO",
+      "pergunta": "O que acontece após 3 recusas injustificadas do habilitado à adoção dentro do perfil?",
+      "resposta": "Haverá reavaliação da habilitação concedida.",
+      "artigo": "Art. 197-E, §4º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-144",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A adoção por estrangeiro é modalidade excepcional de colocação em família substituta?",
+      "resposta": "Sim, constitui medida excepcional, somente admissível na modalidade de adoção.",
+      "artigo": "Art. 31",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-145",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "É possível a adoção após a morte do adotante?",
+      "resposta": "Sim, se houver inequívoca manifestação de vontade e o adotante vier a falecer no curso do procedimento, antes da sentença.",
+      "artigo": "Art. 42, §6º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-146",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A sentença de adoção pode modificar o prenome do adotado?",
+      "resposta": "Sim, a pedido do adotante ou do adotado, sendo obrigatória a oitiva do adotando se a modificação for pedida pelo adotante.",
+      "artigo": "Art. 47, §5º e §6º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-147",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "É obrigatório o consentimento do adotando maior de 12 anos?",
+      "resposta": "Sim, será necessário seu consentimento, colhido em audiência.",
+      "artigo": "Art. 28, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-148",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "A remissão pode ser aplicada após o início do procedimento judicial?",
+      "resposta": "Sim, em qualquer fase, antes da sentença.",
+      "artigo": "Art. 188",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-149",
+      "categoria": "PRÁTICA DE ATO INFRACIONAL",
+      "pergunta": "A intimação da sentença de internação deve ser feita a quem?",
+      "resposta": "Ao adolescente e ao seu defensor; se não encontrado o adolescente, a seus pais ou responsável.",
+      "artigo": "Art. 190",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-150",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "O Conselho Tutelar pode expedir notificações?",
+      "resposta": "Sim.",
+      "artigo": "Art. 136, VII",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-151",
+      "categoria": "CONSELHO TUTELAR",
+      "pergunta": "O que o Conselho Tutelar deve fazer se entender necessário o afastamento da criança da família?",
+      "resposta": "Comunicar incontinenti o fato ao Ministério Público.",
+      "artigo": "Art. 136, Parágrafo único",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-152",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "É obrigatório o acompanhante para a gestante durante o pré-natal, parto e pós-parto?",
+      "resposta": "Sim, a gestante e parturiente têm direito a 1 acompanhante de sua preferência.",
+      "artigo": "Art. 8º, §6º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-153",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "O que deve fazer a atenção primária se a gestante abandonar o pré-natal?",
+      "resposta": "Fazer a busca ativa da gestante.",
+      "artigo": "Art. 8º, §9º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-154",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "Unidades de terapia intensiva neonatal devem dispor de que recurso?",
+      "resposta": "Banco de leite humano ou unidade de coleta de leite humano.",
+      "artigo": "Art. 9º, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-155",
+      "categoria": "DIREITO À EDUCAÇÃO",
+      "pergunta": "O poder público deve recensear os educandos no ensino fundamental?",
+      "resposta": "Sim, e fazer-lhes a chamada, zelando pela frequência junto aos pais.",
+      "artigo": "Art. 54, §3º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-156",
+      "categoria": "DIREITO À PROFISSIONALIZAÇÃO",
+      "pergunta": "O adolescente aprendiz tem direito a bolsa?",
+      "resposta": "Sim, ao adolescente até 14 anos é assegurada bolsa de aprendizagem. Ao maior de 14, direitos trabalhistas e previdenciários.",
+      "artigo": "Art. 64 e 65",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-157",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "Revistas com material impróprio para crianças devem ser comercializadas como?",
+      "resposta": "Em embalagem lacrada, com advertência de seu conteúdo.",
+      "artigo": "Art. 78",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-158",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "É proibida a entrada de criança em casas de jogos com apostas?",
+      "resposta": "Sim, os responsáveis devem afixar aviso orientando o público.",
+      "artigo": "Art. 80",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-159",
+      "categoria": "POLÍTICA DE ATENDIMENTO",
+      "pergunta": "A função de membro do Conselho de Direitos é remunerada?",
+      "resposta": "Não, é considerada de interesse público relevante e não será remunerada.",
+      "artigo": "Art. 89",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-160",
+      "categoria": "MEDIDAS DE PROTEÇÃO",
+      "pergunta": "As medidas de proteção devem ser acompanhadas da regularização do registro civil?",
+      "resposta": "Sim.",
+      "artigo": "Art. 102",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-161",
+      "categoria": "MEDIDAS AOS PAIS",
+      "pergunta": "A suspensão ou destituição do poder familiar pode ser aplicada como medida?",
+      "resposta": "Sim, são medidas aplicáveis aos pais ou responsável.",
+      "artigo": "Art. 129, X",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-162",
+      "categoria": "JUSTIÇA DA INFÂNCIA",
+      "pergunta": "O juiz pode disciplinar a entrada de criança em boate?",
+      "resposta": "Sim, através de portaria.",
+      "artigo": "Art. 149, I, c",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-163",
+      "categoria": "PROCEDIMENTOS",
+      "pergunta": "A autoridade judiciária pode determinar medidas de ofício?",
+      "resposta": "Sim, se a medida não corresponder a procedimento previsto, poderá investigar e ordenar providências, ouvido o MP.",
+      "artigo": "Art. 153",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-164",
+      "categoria": "PROCEDIMENTOS - PERDA DO PODER FAMILIAR",
+      "pergunta": "A citação do requerido privado de liberdade deve ser pessoal?",
+      "resposta": "Sim.",
+      "artigo": "Art. 158, §2º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-165",
+      "categoria": "PROCEDIMENTOS - ADOÇÃO",
+      "pergunta": "O consentimento dos pais para a adoção só tem valor se dado quando?",
+      "resposta": "Após o nascimento da criança.",
+      "artigo": "Art. 166, §6º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-166",
+      "categoria": "PROCEDIMENTOS - ATO INFRACIONAL",
+      "pergunta": "Em caso de flagrante com violência, o que a autoridade policial deve lavrar?",
+      "resposta": "Auto de apreensão.",
+      "artigo": "Art. 173",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-167",
+      "categoria": "MINISTÉRIO PÚBLICO",
+      "pergunta": "O MP tem livre acesso a locais onde haja criança ou adolescente?",
+      "resposta": "Sim, no exercício de suas funções.",
+      "artigo": "Art. 201, §3º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-168",
+      "categoria": "CRIMES",
+      "pergunta": "Descumprir prazo fixado em benefício de adolescente privado de liberdade é crime?",
+      "resposta": "Sim. Detenção de 6 meses a 2 anos.",
+      "artigo": "Art. 235",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-169",
+      "categoria": "CRIMES",
+      "pergunta": "Impedir ação do Conselho Tutelar no exercício de sua função é crime?",
+      "resposta": "Sim. Detenção de 6 meses a 2 anos.",
+      "artigo": "Art. 236",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-170",
+      "categoria": "INFRACÕES ADMINISTRATIVAS",
+      "pergunta": "Transmitir espetáculo em horário diverso do autorizado é infração?",
+      "resposta": "Sim. Multa de 20 a 100 salários; na reincidência, suspensão da programação por até 2 dias.",
+      "artigo": "Art. 254",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-171",
+      "categoria": "DISPOSIÇÕES PRELIMINARES",
+      "pergunta": "Os direitos do ECA aplicam-se a todas as crianças sem discriminação de quê?",
+      "resposta": "Nascimento, situação familiar, idade, sexo, raça, etnia, cor, religião, deficiência, condição de desenvolvimento, condição econômica, ambiente social, região, local de moradia ou outra condição.",
+      "artigo": "Art. 3º, Parágrafo único",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-172",
+      "categoria": "DIREITO À VIDA E SAÚDE",
+      "pergunta": "A criança com deficiência será atendida de forma segregada?",
+      "resposta": "Não, sem discriminação ou segregação, em suas necessidades gerais e específicas.",
+      "artigo": "Art. 11, §1º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-173",
+      "categoria": "DIREITO À LIBERDADE",
+      "pergunta": "É dever de todos velar pela dignidade da criança, pondo-a a salvo de que tipos de tratamento?",
+      "resposta": "Desumano, violento, aterrorizante, vexatório ou constrangedor.",
+      "artigo": "Art. 18",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-174",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "É garantida a convivência da criança com a mãe ou pai privado de liberdade?",
+      "resposta": "Sim, por meio de visitas periódicas, independentemente de autorização judicial.",
+      "artigo": "Art. 19, §4º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-175",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A falta de recursos materiais é motivo para perda do poder familiar?",
+      "resposta": "Não, não constitui motivo suficiente. A criança deve ser mantida na família de origem, que será incluída em programas de auxílio.",
+      "artigo": "Art. 23",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-176",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O deferimento da guarda a terceiros impede o direito de visitas dos pais?",
+      "resposta": "Não, salvo expressa e fundamentada determinação em contrário do juiz.",
+      "artigo": "Art. 33, §4º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-177",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O poder público deve estimular o acolhimento sob a forma de guarda através de quê?",
+      "resposta": "Assistência jurídica, incentivos fiscais e subsídios.",
+      "artigo": "Art. 34",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-178",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Qual o prazo para o tutor nomeado por testamento ingressar com pedido de controle judicial?",
+      "resposta": "30 dias após a abertura da sucessão.",
+      "artigo": "Art. 37",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-179",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A adoção por ascendente ou irmão é permitida?",
+      "resposta": "Não, não podem adotar os ascendentes e os irmãos do adotando.",
+      "artigo": "Art. 42, §1º",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-180",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Divorciados podem adotar conjuntamente?",
+      "resposta": "Sim, desde que acordem sobre guarda e visitas, o estágio tenha sido iniciado durante a convivência e seja comprovada a existência de vínculos de afinidade.",
+      "artigo": "Art. 42, §4º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-181",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O estágio de convivência pode ser dispensado?",
+      "resposta": "Sim, se o adotando já estiver sob a tutela ou guarda legal do adotante durante tempo suficiente para avaliar a conveniência.",
+      "artigo": "Art. 46, §1º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-182",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A sentença de adoção deve cancelar o registro original do adotado?",
+      "resposta": "Sim, o mandado judicial cancelará o registro original, e o novo registro não terá observação sobre a origem.",
+      "artigo": "Art. 47, §2º e §4º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-183",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Processos de adoção de criança com deficiência têm prioridade de tramitação?",
+      "resposta": "Sim.",
+      "artigo": "Art. 47, §9º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-184",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "A inscrição de postulantes à adoção deve ser precedida de quê?",
+      "resposta": "Período de preparação psicossocial e jurídica.",
+      "artigo": "Art. 50, §3º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-185",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "Haverá cadastros distintos para adoção internacional?",
+      "resposta": "Sim, para residentes fora do país, consultados apenas na inexistência de postulantes nacionais.",
+      "artigo": "Art. 50, §6º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-186",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "O credenciamento de organismos para adoção internacional tem validade de quanto tempo?",
+      "resposta": "2 anos.",
+      "artigo": "Art. 52, §6º",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-187",
+      "categoria": "DIREITO À CONVIVÊNCIA FAMILIAR",
+      "pergunta": "É permitido repasse de recursos de organismos estrangeiros a pessoas físicas nacionais?",
+      "resposta": "Não, é vedado. Eventuais repasses só via Fundo dos Direitos da Criança.",
+      "artigo": "Art. 52-A",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-188",
+      "categoria": "DIREITO À EDUCAÇÃO",
+      "pergunta": "Os municípios devem estimular a destinação de recursos para programações de lazer para a infância?",
+      "resposta": "Sim, com apoio dos estados e da União.",
+      "artigo": "Art. 59",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-189",
+      "categoria": "DIREITO À PROFISSIONALIZAÇÃO",
+      "pergunta": "A formação técnico-profissional deve garantir o quê?",
+      "resposta": "Acesso e frequência obrigatória ao ensino regular; atividade compatível com o desenvolvimento; horário especial.",
+      "artigo": "Art. 63",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-190",
+      "categoria": "DIREITO À PROFISSIONALIZAÇÃO",
+      "pergunta": "É vedado trabalho ao adolescente em locais prejudiciais à sua formação?",
+      "resposta": "Sim.",
+      "artigo": "Art. 67, III",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-191",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "As famílias com crianças com deficiência têm prioridade em políticas de prevenção?",
+      "resposta": "Sim.",
+      "artigo": "Art. 70-A, Parágrafo único",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-192",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "A inobservância das normas de prevenção importa em responsabilidade?",
+      "resposta": "Sim, da pessoa física ou jurídica.",
+      "artigo": "Art. 73",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-193",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "As emissoras de rádio e TV devem exibir programas educativos em horário infantojuvenil?",
+      "resposta": "Sim, somente programas com finalidades educativas, artísticas, culturais e informativas.",
+      "artigo": "Art. 76",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-194",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "Publicações destinadas ao público infantojuvenil podem conter anúncios de bebidas alcoólicas?",
+      "resposta": "Não, é proibido.",
+      "artigo": "Art. 79",
+      "dificuldade": "Fácil"
+    },
+    {
+      "id": "ECA-195",
+      "categoria": "PREVENÇÃO",
+      "pergunta": "Criança pode viajar ao exterior acompanhada apenas de um dos pais?",
+      "resposta": "Sim, se autorizado expressamente pelo outro através de documento com firma reconhecida.",
+      "artigo": "Art. 84, II",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-196",
+      "categoria": "POLÍTICA DE ATENDIMENTO",
+      "pergunta": "A linha de ação de identificação e localização será executada em cooperação com quais cadastros?",
+      "resposta": "Cadastro Nacional de Pessoas Desaparecidas, Cadastro Nacional de Crianças e Adolescentes Desaparecidos e demais cadastros nacionais, estaduais ou municipais.",
+      "artigo": "Art. 87, Parágrafo único",
+      "dificuldade": "Difícil"
+    },
+    {
+      "id": "ECA-197",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "Os programas em execução serão reavaliados no máximo a cada quanto tempo?",
+      "resposta": "2 anos.",
+      "artigo": "Art. 90, §3º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-198",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "O dirigente de entidade de acolhimento é equiparado ao guardião?",
+      "resposta": "Sim, para todos os efeitos de direito.",
+      "artigo": "Art. 92, §1º",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-199",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "As entidades de internação devem reavaliar cada caso no máximo a cada quanto tempo?",
+      "resposta": "6 meses.",
+      "artigo": "Art. 94, XIV",
+      "dificuldade": "Média"
+    },
+    {
+      "id": "ECA-200",
+      "categoria": "ENTIDADES DE ATENDIMENTO",
+      "pergunta": "As entidades de atendimento serão fiscalizadas por quem?",
+      "resposta": "Pelo Judiciário, pelo Ministério Público e pelos Conselhos Tutelares.",
+      "artigo": "Art. 95",
+      "dificuldade": "Fácil"
+    }
+  ],
+  "metadados": {
+    "total_perguntas": 200,
+    "data_geracao": "2024-01-21",
+    "versao_lei": "Consolidada até a Lei nº 15.280/2025",
+    "organizacao": "Por categorias temáticas do ECA",
+    "dificuldade_media": {
+      "Fácil": 55,
+      "Média": 105,
+      "Difícil": 40
+    }
+  }
+}
